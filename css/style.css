@@ -1,0 +1,456 @@
+/*! HTML5 Boilerplate v8.0.0 | MIT License | https://html5boilerplate.com/ */
+
+/* main.css 3.0.0 | MIT License | https://github.com/h5bp/main.css#readme */
+/*
+ * What follows is the result of much research on cross-browser styling.
+ * Credit left inline and big thanks to Nicolas Gallagher, Jonathan Neal,
+ * Kroc Camen, and the H5BP dev community and team.
+ */
+
+/* ==========================================================================
+   Base styles: opinionated defaults
+   ========================================================================== */
+
+html {
+  color: #222;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+/*
+ * Remove text-shadow in selection highlight:
+ * https://twitter.com/miketaylr/status/12228805301
+ *
+ * Customize the background color to match your design.
+ */
+
+::-moz-selection {
+  background: #b3d4fc;
+  text-shadow: none;
+}
+
+::selection {
+  background: #b3d4fc;
+  text-shadow: none;
+}
+
+/*
+ * A better looking default horizontal rule
+ */
+
+hr {
+  display: block;
+  height: 1px;
+  border: 0;
+  border-top: 1px solid #ccc;
+  margin: 1em 0;
+  padding: 0;
+}
+
+/*
+ * Remove the gap between audio, canvas, iframes,
+ * images, videos and the bottom of their containers:
+ * https://github.com/h5bp/html5-boilerplate/issues/440
+ */
+
+audio,
+canvas,
+iframe,
+img,
+svg,
+video {
+  vertical-align: middle;
+}
+
+/*
+ * Remove default fieldset styles.
+ */
+
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+ * Allow only vertical resizing of textareas.
+ */
+
+textarea {
+  resize: vertical;
+}
+
+/* ==========================================================================
+   Author's custom styles
+   ========================================================================== */
+
+/* ==========================================================================
+   Helper classes
+   ========================================================================== */
+
+/*
+ * Hide visually and from screen readers
+ */
+
+.hidden,
+[hidden] {
+  display: none !important;
+}
+
+/*
+ * Hide only visually, but have it available for screen readers:
+ * https://snook.ca/archives/html_and_css/hiding-content-for-accessibility
+ *
+ * 1. For long content, line feeds are not interpreted as spaces and small width
+ *    causes content to wrap 1 word per line:
+ *    https://medium.com/@jessebeach/beware-smushed-off-screen-accessible-text-5952a4c2cbfe
+ */
+
+.visually-hidden {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  /* 1 */
+}
+
+/*
+ * Extends the .visually-hidden class to allow the element
+ * to be focusable when navigated to via the keyboard:
+ * https://www.drupal.org/node/897638
+ */
+
+.visually-hidden.focusable:active,
+.visually-hidden.focusable:focus {
+  clip: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  position: static;
+  white-space: inherit;
+  width: auto;
+}
+
+/*
+ * Hide visually and from screen readers, but maintain layout
+ */
+
+.invisible {
+  visibility: hidden;
+}
+
+/*
+ * Clearfix: contain floats
+ *
+ * The use of `table` rather than `block` is only necessary if using
+ * `::before` to contain the top-margins of child elements.
+ */
+
+.clearfix::before,
+.clearfix::after {
+  content: "";
+  display: table;
+}
+
+.clearfix::after {
+  clear: both;
+}
+
+/* ==========================================================================
+   EXAMPLE Media Queries for Responsive Design.
+   These examples override the primary ('mobile first') styles.
+   Modify as content requires.
+   ========================================================================== */
+
+@media only screen and (min-width: 35em) {
+  /* Style adjustments for viewports that meet the condition */
+}
+
+@media print,
+  (-webkit-min-device-pixel-ratio: 1.25),
+  (min-resolution: 1.25dppx),
+  (min-resolution: 120dpi) {
+  /* Style adjustments for high resolution devices */
+}
+
+/* ==========================================================================
+   Print styles.
+   Inlined to avoid the additional HTTP request:
+   https://www.phpied.com/delay-loading-your-print-css/
+   ========================================================================== */
+
+@media print {
+  *,
+  *::before,
+  *::after {
+    background: #fff !important;
+    color: #000 !important;
+    /* Black prints faster */
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  a,
+  a:visited {
+    text-decoration: underline;
+  }
+
+  a[href]::after {
+    content: " (" attr(href) ")";
+  }
+
+  abbr[title]::after {
+    content: " (" attr(title) ")";
+  }
+
+  /*
+   * Don't show links that are fragment identifiers,
+   * or use the `javascript:` pseudo protocol
+   */
+  a[href^="#"]::after,
+  a[href^="javascript:"]::after {
+    content: "";
+  }
+
+  pre {
+    white-space: pre-wrap !important;
+  }
+
+  pre,
+  blockquote {
+    border: 1px solid #999;
+    page-break-inside: avoid;
+  }
+
+  tr,
+  img {
+    page-break-inside: avoid;
+  }
+
+  p,
+  h2,
+  h3 {
+    orphans: 3;
+    widows: 3;
+  }
+
+  h2,
+  h3 {
+    page-break-after: avoid;
+  }
+}
+
+/* ==========================================================================
+   Aquí empieza la Entrega 1 de Conquer Blocks
+   Header Spa & Beauty
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap&family=Nunito+Sans:wght@300;400;600;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+}
+.background {
+  width: 1920px;
+  height: 820px;
+  background: linear-gradient(to right, #F5F5F5 calc(1285/1920*100%), #A9D6CB calc(635/1920*100%));
+  position: relative;
+/* Esta es una prueba descartada con fondo de dos colores e imagen de mujer:
+  position: relative;
+  height: 1080px;
+  background-image: url("../img/woman.png"), linear-gradient(to right, #F5F5F5 calc(1285/1920*100%), #A9D6CB calc(1285/1920*100%));
+  background-repeat: no-repeat, no-repeat;
+  background-size: 817px, 100% calc(1285/1920*100%);
+  background-position: 804px 146px, left top; */
+}
+.background .woman {
+  position: absolute;
+  left: 804px;
+  top: 146px;
+  z-index: 2;
+}
+.background .flower {
+  position: absolute;
+  opacity: 0.05;
+  left: calc(804px + 882px - 472px);
+  top: calc(146px - (971px - 934px));
+  z-index: 1;
+}
+.content {
+  max-width: 1600px;
+  margin: 0 160px;
+}
+/* HEADER */
+header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 33px;
+}
+header figure {
+  margin: 0;
+}
+header figure img {
+  width: 212px;
+  /* Al logo se le podría añadir un link a la web de empresa pero lo dejo con un cursor únicamente */
+  cursor: pointer;
+}
+header figcaption {
+  display: none;
+}
+header ul {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-left: 165px;
+  padding: 0;
+  list-style: none;
+}
+header a {
+  display: inline-flex;
+  align-items: center;
+  color: #264065;
+  text-decoration: none;
+}
+/* HOVER MENU */
+header li > a {
+  position: relative;
+  color: #264065;
+  transition: color 0.2s ease, transform 0.3s ease;
+}
+header li > a::before {
+  content: "✿"; 
+  position: absolute;
+  left: -20px;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+header li > a:hover::before {
+  opacity: 1;
+  transition-delay: 1s;
+}
+header li > a:hover {
+  color: #264065;
+  text-shadow: 1px 1px 2px #A2CEC6;
+  transform: scale(1.1);
+}
+header a img {
+  padding: 15px;
+}
+header > a:nth-of-type(1) {
+  margin-left: 290px;
+}
+header > a:nth-of-type(2) {
+  margin-left: 0;
+}
+header > a:nth-of-type(3) {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 16px;
+  color: #264065;
+  text-decoration: underline;
+  padding: 15px 30px;
+}
+header > a:nth-of-type(4) {
+  color: white;
+  background-color: #264065;
+  border-radius: 27.5px;
+  padding: 15px 40px;
+}
+/* HERO */
+.hero {
+  width: 760px;
+}
+.hero h1 {
+  font-size: 64px;
+  color: #264065;
+  margin: 0;
+  margin-top: 100px;
+}
+.hero div > p {
+  font-size: 24px;
+  color: #909090;
+  margin: 45px 0 55px 0;
+}
+.hero .buttons {
+  display: flex;
+}
+.hero .buttons a:nth-of-type(1) {
+  color: white;
+  background-color: #264065;
+  text-decoration: none;
+  border-radius: 27.5px;
+  padding: 15px 40px;
+}
+.hero .buttons a:nth-of-type(2) {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  color: #264065;
+  text-decoration: none;
+  margin-left: 50px;
+}
+.hero .buttons a:nth-of-type(2) img {
+  background-color: white;
+  border-radius: 20px;
+  padding: 10px;
+}
+.hero .buttons a:nth-of-type(2) p {
+  margin: 0;
+}
+/* SERVICES */
+.services {
+  width: 579px;
+  background-color: white;
+  display: flex;
+  padding: 32px;
+  gap: 72px;
+  margin-top: 88px;
+}
+.services article {
+  flex: 1;
+  text-align: center;
+}
+.services h3 {
+  font-size: 36px;
+  font-weight: normal;
+  margin: 25px 0;
+}
+.services p {
+  color: #909090;
+  margin: 0;
+  padding-right: 16px;
+  padding-left: 16px;
+}
+/* TESTIMONIALS */
+.testimonials article {
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  width: 357px;
+  padding: 24px;
+  border-radius: 20px;
+  position: absolute;
+  z-index: 3;
+}
+.testimonials article:nth-of-type(1) {
+  top: 435px;
+  left: 1449px;
+}
+.testimonials article:nth-of-type(2) {
+  top: 747px;
+  left: 1309px;
+}
+.testimonials p {
+  margin: 8px 0 8px 0;
+}
+.testimonials span {
+  color: #264065;
+  font-weight: bold;
+}
